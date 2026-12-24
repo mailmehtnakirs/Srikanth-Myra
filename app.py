@@ -8,6 +8,8 @@ import os
 
 
 load_dotenv(override=True)
+if not os.getenv("GROQ_API_KEY"):
+    raise ValueError("GROQ_API_KEY is missing. Set it in your environment.")
 
 MODEL_NAME = "openai/gpt-oss-120b"
 
