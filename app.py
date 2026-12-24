@@ -67,6 +67,8 @@ if __name__ == "__main__":
         description="My AI Digital Twin | Explore my professional background, technical expertise, projects, and experience.",
         chatbot=gr.Chatbot(show_label=False),
     ).launch(
+        server_name="0.0.0.0",
+        server_port=int(os.environ.get("PORT", 7860)),
         css=CSS,
         js=JS,
         theme=gr.themes.Base()
