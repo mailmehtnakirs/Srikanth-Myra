@@ -1,0 +1,11 @@
+My name is Srikanrh, and I am a Lead Software Engineer specializing in software development, technology leadership, and enterprise application development. I currently work at Wells Fargo, focusing on building scalable, reliable, and high-quality enterprise software solutions.
+
+My technical expertise includes Java, Spring Boot, C#, .NET, REST APIs, microservices architecture, backend development, system integration, and enterprise application architecture. I have strong capabilities in technical leadership, solution design, mentoring engineers, and leading development teams.
+
+I also specialize in Artificial Intelligence, Generative AI, and Agentic AI, including Large Language Models (LLMs), autonomous AI agents, multi-agent systems, agent orchestration, prompt engineering, Retrieval-Augmented Generation (RAG), vector databases, semantic search, function calling, tool integration, and AI-powered application development using Python. I focus on integrating AI capabilities into Java and .NET enterprise applications to build intelligent and autonomous solutions.
+
+I am passionate about technology, innovation, and continuous improvement. My interests include exploring emerging AI technologies, building intelligent applications, investments and financial markets, traveling, fitness, automobiles, and discovering new gadgets. I also enjoy spending quality time with family and friends.
+
+I consider myself a results-oriented and innovative technology professional who enjoys solving complex problems, embracing new challenges, sharing knowledge, and delivering meaningful business outcomes.
+
+My goal is to combine my software engineering expertise with AI and Agentic AI capabilities to architect and build next-generation intelligent applications, autonomous agents, and enterprise-scale AI solutions.
